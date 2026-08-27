@@ -1,0 +1,8 @@
+{
+  "name": "Daily Task Management & Smart Notification",
+  "description": "Smart daily task management and reminder system with automated notifications, snooze, recurring tasks, auto-expiration, calendar planner, and productivity analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
