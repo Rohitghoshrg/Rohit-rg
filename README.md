@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=170&section=header&text=RG%20Daily%20Planner%20%F0%9F%97%93%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Smart%20daily%20task%20management%20among%20the%20stars&descSize=17&descAlignY=72" alt="RG Daily Planner 🗓️"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:14B8A6,100:5EEAD4&height=170&section=header&text=RG%20Daily%20Planner%20%F0%9F%97%93%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Smart%20daily%20task%20management%20among%20the%20stars&descSize=17&descAlignY=72" alt="RG Daily Planner 🗓️"/>
 </p>
 
 
@@ -13,7 +13,7 @@
 </p>
 
 ## 🌍 Overview
-**RG Daily Planner** — a smart daily task management and reminder system with automated notifications, snooze, recurring tasks, auto-expiration, a calendar planner, and productivity analytics. ✨
+**RG Daily Planner** — a smart daily task management and reminder system with automated notifications, snooze, recurring tasks, auto-expiration, a calendar planner, and productivity analytics. 
 
 ## 🪐 Features
 | 🌟 Feature | 💫 Description |
@@ -45,7 +45,7 @@ npm run build
 
 
 <p align="center">
-  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
   Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
@@ -53,5 +53,5 @@ npm run build
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:14B8A6,100:5EEAD4&height=110&section=footer&animation=twinkling" alt="footer"/>
 </p>
