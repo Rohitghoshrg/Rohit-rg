@@ -1,9 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=230&section=header&text=RG%20Daily%20Planner%20%F0%9F%97%93%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Smart%20daily%20task%20management%20among%20the%20stars&descSize=17&descAlignY=72" alt="RG Daily Planner 🗓️"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=170&section=header&text=RG%20Daily%20Planner%20%F0%9F%97%93%EF%B8%8F&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Smart%20daily%20task%20management%20among%20the%20stars&descSize=17&descAlignY=72" alt="RG Daily Planner 🗓️"/>
 </p>
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ &nbsp;·&nbsp; <i>Thousands of stars, one universe of code</i> &nbsp;·&nbsp; ✨ ⭐ 🌌 ⭐ ✨</p>
-<p align="center">☀️ 🌍 🔴 Mars · 🪐 Saturn · 🌙 Moon · ☄️ Shooting Stars · 🔭 Telescope · 👨‍🚀 Astronaut · 🚀 Rocket · 🌌 Nebula ✨</p>
 
 
 <p align="center">
@@ -45,7 +43,6 @@ Dev server runs on **port 3000**.
 npm run build
 ```
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨</p>
 
 <p align="center">
   <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
